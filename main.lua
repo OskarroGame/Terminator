@@ -310,6 +310,7 @@ function love.update(dt)
                 type = real_type_of_virus,
             }
             table.insert(viruses, wirus)
+            popups = {}
             timer = 0
             points = 0
             gameTimer = 0
@@ -334,6 +335,7 @@ function love.update(dt)
                 type = real_type_of_virus,
             }
             table.insert(viruses, wirus)
+            popups = {}
             timer = 0
             gameTimer = 0
             time_to_spawn = 2
@@ -360,7 +362,6 @@ function love.update(dt)
 
     function move_down(dt)
         player.y = player.y + player.spd * dt
-        heeHee:play()
     end
 
     function love.mousepressed(mx, my, button)
